@@ -1,5 +1,3 @@
-#Code
-
 ##Source Code
 For this project I used the RFM22 example code provided by SparkFun. A fork of the origingal repository can be found here: [Source Code](https://github.com/dlubawy/RF_Transceiver_Breakout-RFM22B).
 
