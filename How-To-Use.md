@@ -1,4 +1,3 @@
-#How To Use
 ##Download
 To download the code, you need to have git installed. Then use: `git clone https://github.com/dlubawy/ECE387_Chip_Interface.git`
 
