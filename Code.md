@@ -1,7 +1,7 @@
-##Source Code
+## Source Code
 For this project I used the RFM22 example code provided by SparkFun. A fork of the origingal repository can be found here: [Source Code](https://github.com/dlubawy/RF_Transceiver_Breakout-RFM22B).
 
-##Changes to Source
+## Changes to Source
 The first thing I had to do was change the Makefile for my Arduino Uno (ATmega328p) and host system: [Code Diff](https://github.com/dlubawy/ECE387_Chip_Interface/commit/2cc5c761aa45b6e465d35f0b00ecec038a75dbda).
 
 The source code from SparkFun was made for an Arduino Pro (ATmega328) and the pin setup was not right for my Arduino Uno (ATmega328p) so I had to also fix that: [Code Diff](https://github.com/dlubawy/ECE387_Chip_Interface/commit/9d79662519cf3f2a964507144eed92fa706a89b9?diff=unified).
